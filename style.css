@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: #0a0b12; /* deep futuristic blue-black */
+  font-family: 'Inter', sans-serif;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---- UNIQUE FUTURISTIC CARD ---- */
+.card {
+  width: 480px;
+  max-width: 85%;
+  padding: 40px;
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 40px rgba(120, 60, 255, 0.18);
+
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* subtle neon strip behind card (unique accent) */
+.card::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: -30%;
+  width: 160%;
+  height: 160%;
+  background: radial-gradient(circle, rgba(160, 120, 255, 0.1), transparent 70%);
+  z-index: -1;
+}
+
+.shadow {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+  pointer-events: none;
+  filter: blur(30px);
+}
+
+/* ---- TEXT ---- */
+h1.top {
+  color: #f7f7ff;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 1.8rem;
+}
+
+h1 span {
+  color: #a889ff;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+/* ---- PROGRESS ---- */
+.mid {
+  width: 100%;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50px;
+  margin-bottom: 2rem;
+}
+
+.inner {
+  width: 0%; /* dynamic */
+  height: 100%;
+  background: linear-gradient(90deg, #8e5cff, #c29dff);
+  border-radius: inherit;
+  box-shadow: 0 0 15px rgba(170, 130, 255, 0.4);
+}
+
+/* ---- BOTTOM ROW ---- */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #edeaff;
+}
+
+/* ---- BUTTON ---- */
+button {
+  padding: 12px 34px;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  user-select: none;
+
+  background: #8e5cff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow: 0 0 15px rgba(140, 90, 255, 0.35);
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #a076ff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(150, 110, 255, 0.45);
+}
+
+button:active {
+  transform: scale(0.93);
+}
