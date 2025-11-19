@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html,
@@ -53,6 +54,7 @@ main {
   height: 160%;
   background: radial-gradient(circle, rgba(160, 120, 255, 0.1), transparent 70%);
   z-index: -1;
+  user-select: none;
 }
 
 .shadow {
@@ -67,6 +69,7 @@ main {
   transition: opacity 0.2s ease-out;
   pointer-events: none;
   filter: blur(30px);
+  user-select: none;
 }
 
 /* ---- TEXT ---- */
@@ -139,3 +142,4 @@ button:hover {
 button:active {
   transform: scale(0.93);
 }
+
